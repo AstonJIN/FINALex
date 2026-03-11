@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>考研知识库需要访问日历，以便将备考任务同步到系统日历</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>考研知识库需要访问提醒事项，以便管理备考待办</string>
+</dict>
+</plist>
