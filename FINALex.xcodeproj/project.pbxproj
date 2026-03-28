@@ -21,17 +21,65 @@
 			remoteGlobalIDString = 7C8E64E42F5EB88E00676709;
 			remoteInfo = FINALex;
 		};
+		7CC5B5872F61A7AF00A3083F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7C8E64DD2F5EB88E00676709 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7CC5B5792F61A7AD00A3083F;
+			remoteInfo = FINALex_ios;
+		};
+		7CC5B5912F61A7AF00A3083F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7C8E64DD2F5EB88E00676709 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7CC5B5792F61A7AD00A3083F;
+			remoteInfo = FINALex_ios;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		7C8E64E52F5EB88E00676709 /* FINALex.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FINALex.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C8E64F22F5EB88F00676709 /* FINALexTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FINALexTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		7C8E64FC2F5EB88F00676709 /* FINALexUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FINALexUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7CC5B57A2F61A7AE00A3083F /* FINALex_ios.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FINALex_ios.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7CC5B5862F61A7AF00A3083F /* FINALex_iosTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FINALex_iosTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7CC5B5902F61A7AF00A3083F /* FINALex_iosUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FINALex_iosUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		7CC5B5C02F61B06400A3083F /* Exceptions for "FINALex" folder in "FINALex_ios" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Models/AppConfig.swift,
+				Models/ChatMessage.swift,
+				Models/ChatProject.swift,
+				Models/ChatSession.swift,
+				Models/DailyLog.swift,
+				Models/KnowledgePoint.swift,
+				Models/Note.swift,
+				Models/Todo.swift,
+				Models/TodoAttachment.swift,
+				Models/WrongAnswer.swift,
+				rag_index.json,
+				Services/AIService.swift,
+				Services/AppConfigStore.swift,
+				Services/AttachmentService.swift,
+				Services/CalendarService.swift,
+				Services/ChatService.swift,
+				Services/ContentImporter.swift,
+				Services/PomodoroTimer.swift,
+				Services/RAGService.swift,
+			);
+			target = 7CC5B5792F61A7AD00A3083F /* FINALex_ios */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		7C8E64E72F5EB88E00676709 /* FINALex */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7CC5B5C02F61B06400A3083F /* Exceptions for "FINALex" folder in "FINALex_ios" target */,
+			);
 			path = FINALex;
 			sourceTree = "<group>";
 		};
@@ -43,6 +91,21 @@
 		7C8E64FF2F5EB88F00676709 /* FINALexUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = FINALexUITests;
+			sourceTree = "<group>";
+		};
+		7CC5B57B2F61A7AE00A3083F /* FINALex_ios */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FINALex_ios;
+			sourceTree = "<group>";
+		};
+		7CC5B5892F61A7AF00A3083F /* FINALex_iosTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FINALex_iosTests;
+			sourceTree = "<group>";
+		};
+		7CC5B5932F61A7AF00A3083F /* FINALex_iosUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FINALex_iosUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,6 +132,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7CC5B5772F61A7AD00A3083F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CC5B5832F61A7AF00A3083F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CC5B58D2F61A7AF00A3083F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -78,6 +162,9 @@
 				7C8E64E72F5EB88E00676709 /* FINALex */,
 				7C8E64F52F5EB88F00676709 /* FINALexTests */,
 				7C8E64FF2F5EB88F00676709 /* FINALexUITests */,
+				7CC5B57B2F61A7AE00A3083F /* FINALex_ios */,
+				7CC5B5892F61A7AF00A3083F /* FINALex_iosTests */,
+				7CC5B5932F61A7AF00A3083F /* FINALex_iosUITests */,
 				7C8E64E62F5EB88E00676709 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,6 +175,9 @@
 				7C8E64E52F5EB88E00676709 /* FINALex.app */,
 				7C8E64F22F5EB88F00676709 /* FINALexTests.xctest */,
 				7C8E64FC2F5EB88F00676709 /* FINALexUITests.xctest */,
+				7CC5B57A2F61A7AE00A3083F /* FINALex_ios.app */,
+				7CC5B5862F61A7AF00A3083F /* FINALex_iosTests.xctest */,
+				7CC5B5902F61A7AF00A3083F /* FINALex_iosUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -163,6 +253,74 @@
 			productReference = 7C8E64FC2F5EB88F00676709 /* FINALexUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		7CC5B5792F61A7AD00A3083F /* FINALex_ios */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7CC5B59E2F61A7AF00A3083F /* Build configuration list for PBXNativeTarget "FINALex_ios" */;
+			buildPhases = (
+				7CC5B5762F61A7AD00A3083F /* Sources */,
+				7CC5B5772F61A7AD00A3083F /* Frameworks */,
+				7CC5B5782F61A7AD00A3083F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				7CC5B57B2F61A7AE00A3083F /* FINALex_ios */,
+			);
+			name = FINALex_ios;
+			packageProductDependencies = (
+			);
+			productName = FINALex_ios;
+			productReference = 7CC5B57A2F61A7AE00A3083F /* FINALex_ios.app */;
+			productType = "com.apple.product-type.application";
+		};
+		7CC5B5852F61A7AF00A3083F /* FINALex_iosTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7CC5B59F2F61A7AF00A3083F /* Build configuration list for PBXNativeTarget "FINALex_iosTests" */;
+			buildPhases = (
+				7CC5B5822F61A7AF00A3083F /* Sources */,
+				7CC5B5832F61A7AF00A3083F /* Frameworks */,
+				7CC5B5842F61A7AF00A3083F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7CC5B5882F61A7AF00A3083F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7CC5B5892F61A7AF00A3083F /* FINALex_iosTests */,
+			);
+			name = FINALex_iosTests;
+			packageProductDependencies = (
+			);
+			productName = FINALex_iosTests;
+			productReference = 7CC5B5862F61A7AF00A3083F /* FINALex_iosTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		7CC5B58F2F61A7AF00A3083F /* FINALex_iosUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7CC5B5A02F61A7AF00A3083F /* Build configuration list for PBXNativeTarget "FINALex_iosUITests" */;
+			buildPhases = (
+				7CC5B58C2F61A7AF00A3083F /* Sources */,
+				7CC5B58D2F61A7AF00A3083F /* Frameworks */,
+				7CC5B58E2F61A7AF00A3083F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7CC5B5922F61A7AF00A3083F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7CC5B5932F61A7AF00A3083F /* FINALex_iosUITests */,
+			);
+			name = FINALex_iosUITests;
+			packageProductDependencies = (
+			);
+			productName = FINALex_iosUITests;
+			productReference = 7CC5B5902F61A7AF00A3083F /* FINALex_iosUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +342,17 @@
 						CreatedOnToolsVersion = 26.3;
 						TestTargetID = 7C8E64E42F5EB88E00676709;
 					};
+					7CC5B5792F61A7AD00A3083F = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					7CC5B5852F61A7AF00A3083F = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 7CC5B5792F61A7AD00A3083F;
+					};
+					7CC5B58F2F61A7AF00A3083F = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 7CC5B5792F61A7AD00A3083F;
+					};
 				};
 			};
 			buildConfigurationList = 7C8E64E02F5EB88E00676709 /* Build configuration list for PBXProject "FINALex" */;
@@ -203,6 +372,9 @@
 				7C8E64E42F5EB88E00676709 /* FINALex */,
 				7C8E64F12F5EB88F00676709 /* FINALexTests */,
 				7C8E64FB2F5EB88F00676709 /* FINALexUITests */,
+				7CC5B5792F61A7AD00A3083F /* FINALex_ios */,
+				7CC5B5852F61A7AF00A3083F /* FINALex_iosTests */,
+				7CC5B58F2F61A7AF00A3083F /* FINALex_iosUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +395,27 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		7C8E64FA2F5EB88F00676709 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CC5B5782F61A7AD00A3083F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CC5B5842F61A7AF00A3083F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CC5B58E2F61A7AF00A3083F /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +446,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7CC5B5762F61A7AD00A3083F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CC5B5822F61A7AF00A3083F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CC5B58C2F61A7AF00A3083F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +479,16 @@
 			isa = PBXTargetDependency;
 			target = 7C8E64E42F5EB88E00676709 /* FINALex */;
 			targetProxy = 7C8E64FD2F5EB88F00676709 /* PBXContainerItemProxy */;
+		};
+		7CC5B5882F61A7AF00A3083F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7CC5B5792F61A7AD00A3083F /* FINALex_ios */;
+			targetProxy = 7CC5B5872F61A7AF00A3083F /* PBXContainerItemProxy */;
+		};
+		7CC5B5922F61A7AF00A3083F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7CC5B5792F61A7AD00A3083F /* FINALex_ios */;
+			targetProxy = 7CC5B5912F61A7AF00A3083F /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -543,6 +767,171 @@
 			};
 			name = Release;
 		};
+		7CC5B5982F61A7AF00A3083F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B2V9U385Y8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "用于同步备考计划到系统日历";
+				INFOPLIST_KEY_NSCameraUsageDescription = "用于拍照添加到笔记或错题本";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于语音输入 AI 助手";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "用于在笔记中插入图片";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "test.FINALex-ios";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7CC5B5992F61A7AF00A3083F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = B2V9U385Y8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "用于同步备考计划到系统日历";
+				INFOPLIST_KEY_NSCameraUsageDescription = "用于拍照添加到笔记或错题本";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "用于语音输入 AI 助手";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "用于在笔记中插入图片";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "test.FINALex-ios";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7CC5B59A2F61A7AF00A3083F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "test.FINALex-iosTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FINALex_ios.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FINALex_ios";
+			};
+			name = Debug;
+		};
+		7CC5B59B2F61A7AF00A3083F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "test.FINALex-iosTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FINALex_ios.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FINALex_ios";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		7CC5B59C2F61A7AF00A3083F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "test.FINALex-iosUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FINALex_ios;
+			};
+			name = Debug;
+		};
+		7CC5B59D2F61A7AF00A3083F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "test.FINALex-iosUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FINALex_ios;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -578,6 +967,33 @@
 			buildConfigurations = (
 				7C8E650D2F5EB88F00676709 /* Debug */,
 				7C8E650E2F5EB88F00676709 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7CC5B59E2F61A7AF00A3083F /* Build configuration list for PBXNativeTarget "FINALex_ios" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7CC5B5982F61A7AF00A3083F /* Debug */,
+				7CC5B5992F61A7AF00A3083F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7CC5B59F2F61A7AF00A3083F /* Build configuration list for PBXNativeTarget "FINALex_iosTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7CC5B59A2F61A7AF00A3083F /* Debug */,
+				7CC5B59B2F61A7AF00A3083F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7CC5B5A02F61A7AF00A3083F /* Build configuration list for PBXNativeTarget "FINALex_iosUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7CC5B59C2F61A7AF00A3083F /* Debug */,
+				7CC5B59D2F61A7AF00A3083F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

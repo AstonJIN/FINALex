@@ -6,7 +6,11 @@
 //
 
 import Foundation
+#if os(macOS)
 import AppKit
+#elseif os(iOS)
+import UIKit
+#endif
 
 class AttachmentService {
     static let shared = AttachmentService()
@@ -52,6 +56,7 @@ class AttachmentService {
         try? FileManager.default.removeItem(at: url)
     }
 
+    #if os(macOS)
     // 打开文件（用系统默认 App）
     func openAttachment(_ attachment: TodoAttachment) {
         guard let url = attachment.localURL else { return }
@@ -63,4 +68,18 @@ class AttachmentService {
         guard let url = attachment.localURL else { return }
         NSWorkspace.shared.activateFileViewerSelecting([url])
     }
+    #elseif os(iOS)
+    // iOS 版本：使用 UIDocumentInteractionController 或 share sheet
+    func openAttachment(_ attachment: TodoAttachment) {
+        // iOS implementation would use UIDocumentInteractionController
+        // For now, just a placeholder
+        guard let url = attachment.localURL else { return }
+        print("Open attachment on iOS: \(url)")
+    }
+
+    func revealInFinder(_ attachment: TodoAttachment) {
+        // iOS doesn't have Finder, this is a no-op
+        print("Reveal in Finder not available on iOS")
+    }
+    #endif
 }

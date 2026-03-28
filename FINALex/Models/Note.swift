@@ -7,7 +7,11 @@
 
 import Foundation
 import SwiftData
+#if os(macOS)
 import AppKit
+#elseif os(iOS)
+import UIKit
+#endif
 
 @Model
 final class Note {
